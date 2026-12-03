@@ -2,12 +2,16 @@
 
 <table><tr><td valign="top" width="33%">
 
-### 🚀 Releases
-<!-- releases starts -->
-*Nenhuma release publicada ainda.*
-<!-- releases ends -->
+### 🎮 Game Devlog
+<!-- devlog starts -->
+[[Diversão Educativa] Devlog 001 - Identidade Visual!](https://gamedesigner.space/posts/diverso-educativa---devlog-001-nossa-identidade-visual/) - 2026-08-31
 
-Mais em [GitHub](https://github.com/Skedar?tab=repositories)
+[[Diversão Educativa] Devlog 000 - Iniciando os Preparativos](https://gamedesigner.space/posts/devlog-00-iniciando-preparativos/) - 2025-02-28
+
+[Hello...World!](https://gamedesigner.space/posts/helloworld/) - 2025-01-15
+<!-- devlog ends -->
+
+Mais em [gamedesigner.space](https://gamedesigner.space/)
 </td><td valign="top" width="34%">
 
 ### 📝 Blog
@@ -26,21 +30,13 @@ Mais em [GitHub](https://github.com/Skedar?tab=repositories)
 Mais em [skedarcorp.com](https://skedarcorp.com/)
 </td><td valign="top" width="33%">
 
-### 🎮 Devlog
-<!-- devlog starts -->
-[[Diversão Educativa] Devlog 001 - Identidade Visual!](https://gamedesigner.space/posts/diverso-educativa---devlog-001-nossa-identidade-visual/) - 2026-08-31
+### 🚀 GitHub Releases
+<!-- releases starts -->
+*Nenhuma release publicada ainda.*
+<!-- releases ends -->
 
-[[Diversão Educativa] Devlog 000 - Iniciando os Preparativos](https://gamedesigner.space/posts/devlog-00-iniciando-preparativos/) - 2025-02-28
-
-[Hello...World!](https://gamedesigner.space/posts/helloworld/) - 2025-01-15
-<!-- devlog ends -->
-
-Mais em [gamedesigner.space](https://gamedesigner.space/)
+Mais em [GitHub](https://github.com/Skedar?tab=repositories)
 </td></tr></table>
-
-<a href="https://github.com/Skedar/Skedar/actions"><img src="https://github.com/Skedar/Skedar/actions/workflows/build.yml/badge.svg" align="right" alt="Build README"></a>
-
-<br clear="both">
 
 ---
 
