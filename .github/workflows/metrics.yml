@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "0 0 * * *" # Atualiza diariamente à meia-noite (UTC)
   workflow_dispatch:    # Permite executar manualmente na aba Actions
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/metrics.yml"
 
 jobs:
   metrics:
