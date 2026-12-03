@@ -21,7 +21,7 @@ jobs:
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: Skedar
           template: classic
-          base: header, activity, community, repositories
+          base: header, activity, repositories
           config_timezone: America/Sao_Paulo
 
       # 2) Gráfico isométrico de contribuições
@@ -35,7 +35,7 @@ jobs:
           template: classic
           base: ""
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
+          plugin_isocalendar_duration: half-year
 
       # 3) Linguagens mais usadas
       - name: Languages

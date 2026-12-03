@@ -8,13 +8,6 @@
 </div>
 
 <div align="center">
-  <img src="./metrics/overview.svg" alt="GitHub Overview" />
-</div>
-<div>
-<img src="./metrics/isocalendar.svg" alt="Isometric Calendar" />
-</div>
-
-<div align="center">
   <img src="./metrics/languages.svg" width="48%" alt="Most Used Languages" />
   <img src="./metrics/steam.svg" width="48%" alt="Steam Activity" />
 </div>
