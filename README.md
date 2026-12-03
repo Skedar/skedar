@@ -35,6 +35,7 @@
 
 ### 🚀 **Últimas Releases no GitHub**
 <!-- releases starts -->
+*Nenhuma release publicada ainda.*
 <!-- releases ends -->
 
 ### 🤖 **Entre em contato comigo**
