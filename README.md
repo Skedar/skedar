@@ -17,6 +17,25 @@
   <img src="./metrics/achievements.svg" width="48%" alt="GitHub Achievements" />
 </div>
 
+### 📝 **Últimos posts do Blog ([skedarcorp.com](https://skedarcorp.com))**
+<!-- blog starts -->
+* [Como instalar e configurar o Odoo 18 com localização Brasileira l10n-brazil através do TrueNAS Scale](https://skedarcorp.com/como-instalar-e-configurar-o-odoo-18-com-localizacao-brasileira-l10n-brazil-atraves-do-truenas-scale/) - 2026-11-10
+* [Como a Tecnologia Está Transformando a Alfabetização: Tendências, Evidências e Estratégias de Ação](https://skedarcorp.com/tecnologia-e-educacao-infantil/) - 2025-07-10
+* [Tor, Deep Web e Dark Web: O Guia Completo para Entender, Acessar e Navegar com Segurança](https://skedarcorp.com/tor-deep-web-e-dark-web-o-guia-completo-para-entender-acessar-e-navegar-com-seguranca/) - 2025-03-10
+* [VOCÊ SABE O QUE É FOSS? : O Guia Completo sobre Software Livre e de Código Aberto](https://skedarcorp.com/voce-sabe-o-que-e-foss-o-guia-completo-sobre-software-livre-e-de-codigo-aberto/) - 2025-03-07
+* [ANÁLISE: O Papel do Docker na Modernização de Infraestruturas de TI – Como os Contêineres Estão Transformando a Tecnologia](https://skedarcorp.com/analise-o-papel-do-docker-na-modernizacao-de-infraestruturas-de-ti-como-os-conteineres-estao-transformando-a-tecnologia/) - 2025-02-26
+<!-- blog ends -->
+
+### 🎮 **Últimos posts do Devlog ([gamedesigner.space](https://gamedesigner.space))**
+<!-- devlog starts -->
+* [[Diversão Educativa] Devlog 001 - Identidade Visual!](https://gamedesigner.space/posts/diverso-educativa---devlog-001-nossa-identidade-visual/) - 2026-08-31
+* [[Diversão Educativa] Devlog 000 - Iniciando os Preparativos](https://gamedesigner.space/posts/devlog-00-iniciando-preparativos/) - 2025-02-28
+* [Hello...World!](https://gamedesigner.space/posts/helloworld/) - 2025-01-15
+<!-- devlog ends -->
+
+### 🚀 **Últimas Releases no GitHub**
+<!-- releases starts -->
+<!-- releases ends -->
 
 ### 🤖 **Entre em contato comigo**
 - 💼 [Portfolio + Currículum](https://skedar.com.br)
