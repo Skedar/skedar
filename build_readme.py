@@ -126,8 +126,8 @@ def format_entries_markdown(entries: list[dict[str, str]], empty_msg: str) -> st
     lines = []
     for entry in entries:
         date_suffix = f" - {entry['published']}" if entry["published"] else ""
-        lines.append(f"* [{entry['title']}]({entry['url']}){date_suffix}")
-    return "\n".join(lines)
+        lines.append(f"[{entry['title']}]({entry['url']}){date_suffix}")
+    return "\n\n".join(lines)
 
 
 def fetch_github_releases(token: str, login: str, limit: int = 5) -> list[dict[str, str]]:
@@ -232,10 +232,10 @@ def format_releases_markdown(releases: list[dict[str, str]]) -> str:
     if not releases:
         return "*Nenhuma release publicada ainda.*"
     lines = [
-        f"* [{rel['label']}]({rel['url']}) - {rel['published']}"
+        f"[{rel['label']}]({rel['url']}) - {rel['published']}"
         for rel in releases
     ]
-    return "\n".join(lines)
+    return "\n\n".join(lines)
 
 
 def main() -> int:
