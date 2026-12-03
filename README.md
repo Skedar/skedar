@@ -4,13 +4,15 @@
 
 <div align="center">
   <img src="./metrics/overview.svg" width="48%" alt="GitHub Overview" />
-  <img src="./metrics/isocalendar.svg" width="48%" alt="Isometric Calendar" />
+    <img src="./metrics/steam.svg" width="48%" alt="Steam Activity" />
 </div>
+
 
 <div align="center">
   <img src="./metrics/languages.svg" width="48%" alt="Most Used Languages" />
-  <img src="./metrics/steam.svg" width="48%" alt="Steam Activity" />
+    <img src="./metrics/isocalendar.svg" width="48%" alt="Isometric Calendar" />
 </div>
+
 
 ### 🤖 **Entre em contato comigo**
 - 💼 [Portfolio + Currículum](https://skedar.com.br)
