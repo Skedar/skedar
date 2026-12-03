@@ -1,0 +1,29 @@
+name: Update Space Shooter Game
+
+on:
+  schedule:
+    - cron: "45 0 * * *" # Atualiza diariamente às 00:45 UTC
+  workflow_dispatch:     # Permite executar manualmente quando quiser
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-game.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-game:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: czl9707/gh-space-shooter@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: Skedar
+          output-path: "metrics/space-shooter.gif"
+          strategy: "random"
+          fps: 30
