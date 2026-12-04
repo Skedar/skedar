@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hello+World!;Test+test+test)](https://git.io/typing-svg)
+![Typing SVG](./assets/typing.svg)
 
 <h5 align="center">> Hello World!<br><br>QA Engineer focado em games com CTFL e CT-GaMe. <br>Vivo caçando bugs, polindo experiências e garantindo que cada frame faça sentido. <br><br>Quando sobra tempo, brinco com DIY,  Arduino, IoT e APPs só pra manter a curiosidade afiada.</h5>
 
@@ -7,19 +7,19 @@
 </div>
 <p align="center">
   <a href="https://deadpiratestudios.com">
-    <img src="https://img.shields.io/badge/Dead%20Pirate%20Studios-Visit-333333?style=for-the-badge&logo=itchdotio&logoColor=white&labelColor=333333" alt="Dead Pirate Studios">
+    <img src="./assets/badges/dead-pirate-studios.svg" alt="Dead Pirate Studios">
   </a>
 
   <a href="https://viralforge.com.br">
-    <img src="https://img.shields.io/badge/Viral%20Forge-Visit-333333?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=333333" alt="Viral Forge">
+    <img src="./assets/badges/viral-forge.svg" alt="Viral Forge">
   </a>
 
   <a href="https://skedar.github.io">
-    <img src="https://img.shields.io/badge/Skedar%20Projects-Visit-333333?style=for-the-badge&logo=github&logoColor=white&labelColor=333333" alt="Skedar Projects">
+    <img src="./assets/badges/skedar-projects.svg" alt="Skedar Projects">
   </a>
 
   <a href="https://buymeacoffee.com/skedar">
-    <img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Ginger%20Ale-333333?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=333333" alt="Buy Me a Ginger Ale">
+    <img src="./assets/badges/buy-me-a-ginger-ale.svg" alt="Buy Me a Ginger Ale">
   </a>
 </p>
 
@@ -143,47 +143,27 @@ Mais em [GitHub](https://github.com/Skedar?tab=repositories)
   <tr>
     <td width="20%" align="center">
       <a href="https://www.linkedin.com/in/skedarcorp">
-        <img
-          width="100%"
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fskedarcorp&size=square&rounded=24"
-          alt="LinkedIn"
-        >
+        <img width="100%" src="./assets/social/linkedin.svg" alt="LinkedIn">
       </a>
     </td>
     <td width="20%" align="center">
       <a href="https://dev.to/skedar">
-        <img
-          width="100%"
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fdev.to%2Fskedar&size=square&rounded=24"
-          alt="DEV Community"
-        >
+        <img width="100%" src="./assets/social/devto.svg" alt="DEV Community">
       </a>
     </td>
     <td width="20%" align="center">
       <a href="https://www.reddit.com/user/skedarcorp">
-        <img
-          width="100%"
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.reddit.com%2Fuser%2Fskedarcorp&size=square&rounded=24"
-          alt="Reddit"
-        >
+        <img width="100%" src="./assets/social/reddit.svg" alt="Reddit">
       </a>
     </td>
     <td width="20%" align="center">
       <a href="https://discord.com/users/skedarcorp">
-        <img
-          width="100%"
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fdiscord.com%2Fusers%2Fskedarcorp&size=square&rounded=24"
-          alt="Discord"
-        >
+        <img width="100%" src="./assets/social/discord.svg" alt="Discord">
       </a>
     </td>
     <td width="20%" align="center">
       <a href="https://www.instagram.com/skedarproject">
-        <img
-          width="100%"
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.instagram.com%2Fskedarproject&size=square&rounded=24"
-          alt="Instagram"
-        >
+        <img width="100%" src="./assets/social/instagram.svg" alt="Instagram">
       </a>
     </td>
   </tr>
