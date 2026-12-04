@@ -10,10 +10,6 @@
     <img src="./assets/badges/dead-pirate-studios.svg" alt="Dead Pirate Studios">
   </a>
 
-  <a href="https://viralforge.com.br">
-    <img src="./assets/badges/viral-forge.svg" alt="Viral Forge">
-  </a>
-
   <a href="https://skedar.github.io">
     <img src="./assets/badges/skedar-projects.svg" alt="Skedar Projects">
   </a>
@@ -24,14 +20,24 @@
 </p>
 
 ---
-<div align="center">
-  <img src="./metrics/languages.svg" width="48%" alt="Most Used Languages" />
-  <img src="./metrics/isocalendar.svg" width="48%" alt="Isometric Calendar" />
-</div>
-<div align="center">
- <img src="./metrics/achievements.svg" width="48%" alt="GitHub Achievements" />
-  <img src="./metrics/steam.svg" width="48%" alt="Steam Activity" />
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <img src="./metrics/languages.svg" width="100%" alt="Most Used Languages" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img src="./metrics/isocalendar.svg" width="100%" alt="Isometric Calendar" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <img src="./metrics/achievements.svg" width="100%" alt="GitHub Achievements" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img src="./metrics/steam.svg" width="100%" alt="Steam Activity" />
+    </td>
+  </tr>
+</table>
 
 ---
 <h2 align="center">Active Projects_</h2>
