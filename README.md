@@ -6,8 +6,10 @@
 
 <h5 align="center">> Hello World!</h5> <br><br>
  <p align="center">
- 
- QA Engineer focado em games com CTFL e CT-GaMe. <br>Vivo caçando bugs, polindo experiências e garantindo que cada frame faça sentido. <br><br>
+ QA Engineer focado em games com CTFL e CT-GaMe. <br>Vivo caçando bugs, polindo experiências e garantindo que cada frame faça sentido.
+ </p>
+<br><br>
+<p align="center">
 <samp>
  「 Quando sobra tempo, brinco com DIY,  Arduino, IoT e APPs só pra manter a curiosidade afiada. 」
  </samp>
