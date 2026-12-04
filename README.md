@@ -4,9 +4,14 @@
 
 ![Typing SVG](./assets/typing.svg)
 
-<h5 align="center">> Hello World!<br><br>
+<h5 align="center">> Hello World!</h5> <br><br>
+ <p align="center">
+ <samp>
 「 QA Engineer focado em games com CTFL e CT-GaMe. <br>Vivo caçando bugs, polindo experiências e garantindo que cada frame faça sentido. 」 
- <br><br>「 Quando sobra tempo, brinco com DIY,  Arduino, IoT e APPs só pra manter a curiosidade afiada. 」</h5>
+
+ 「 Quando sobra tempo, brinco com DIY,  Arduino, IoT e APPs só pra manter a curiosidade afiada. 」
+ </samp>
+</p>
 
 <div align="center">
   <img src="./metrics/space-shooter.gif" alt="GitHub Space Shooter" />
