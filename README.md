@@ -4,6 +4,19 @@
   <img src="./metrics/space-shooter.gif" alt="GitHub Space Shooter" />
 </div>
 
+---
+
+<div align="center">
+  <img src="./metrics/steam.svg" width="48%" alt="Steam Activity" />
+    <img src="./metrics/achievements.svg" width="48%" alt="GitHub Achievements" />
+</div>
+
+<div align="center">
+  <img src="./metrics/languages.svg" width="48%" alt="Most Used Languages" />
+  <img src="./metrics/isocalendar.svg" width="48%" alt="Isometric Calendar" />
+</div>
+
+---
 <table><tr><td valign="top" width="33%">
 
 ### 🎮 Game Devlog
@@ -41,22 +54,7 @@ Mais em [skedarcorp.com](https://skedarcorp.com/)
 
 Mais em [GitHub](https://github.com/Skedar?tab=repositories)
 </td></tr></table>
-
 ---
-
-<div align="center">
-  <img src="./metrics/overview.svg" width="48%" alt="GitHub Overview" />
-  <img src="./metrics/steam.svg" width="48%" alt="Steam Activity" />
-</div>
-
-<div align="center">
-  <img src="./metrics/languages.svg" width="48%" alt="Most Used Languages" />
-  <img src="./metrics/isocalendar.svg" width="48%" alt="Isometric Calendar" />
-</div>
-
-<div align="center">
-  <img src="./metrics/achievements.svg" width="48%" alt="GitHub Achievements" />
-</div>
 
 ### 🤖 **Entre em contato comigo**
 - 💼 [Portfolio + Currículum](https://skedar.com.br)
