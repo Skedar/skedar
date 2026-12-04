@@ -10,9 +10,10 @@
   <img src="./metrics/isocalendar.svg" width="48%" alt="Isometric Calendar" />
 </div>
 <div align="center">
+ <img src="./metrics/achievements.svg" width="48%" alt="GitHub Achievements" />
   <img src="./metrics/steam.svg" width="48%" alt="Steam Activity" />
-    <img src="./metrics/achievements.svg" width="48%" alt="GitHub Achievements" />
 </div>
+
 ---
 <table><tr><td valign="top" width="33%">
 
@@ -52,6 +53,24 @@ Mais em [skedarcorp.com](https://skedarcorp.com/)
 Mais em [GitHub](https://github.com/Skedar?tab=repositories)
 </td></tr></table>
 ---
+
+<p align="center">
+  <a href="https://deadpiratestudios.com">
+    <img src="https://img.shields.io/badge/Dead%20Pirate%20Studios-Visit-333333?style=for-the-badge&logo=itchdotio&logoColor=white&labelColor=333333" alt="Dead Pirate Studios">
+  </a>
+
+  <a href="https://viralforge.com.br">
+    <img src="https://img.shields.io/badge/Viral%20Forge-Visit-333333?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=333333" alt="Viral Forge">
+  </a>
+
+  <a href="https://skedar.github.io">
+    <img src="https://img.shields.io/badge/Skedar%20Projects-Visit-333333?style=for-the-badge&logo=github&logoColor=white&labelColor=333333" alt="Skedar Projects">
+  </a>
+
+  <a href="https://buymeacoffee.com/skedar">
+    <img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Ginger%20Ale-333333?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=333333" alt="Buy Me a Ginger Ale">
+  </a>
+</p>
 
 ### 🤖 **Entre em contato comigo**
 - 💼 [Portfolio + Currículum](https://skedar.com.br)
