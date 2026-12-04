@@ -157,7 +157,6 @@
 <p align="center">
   <img width="100%" src="./assets/dividers/divider_dual_energy_tracks.svg" alt="divider_twin_serpant" />
 </p>
-<br>
 <p align="center">
   <img width="100%" src="./assets/banner.svg" alt="Header Banner" />
 </p>
