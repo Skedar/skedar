@@ -1,8 +1,27 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hello+World!;Test+test+test)](https://git.io/typing-svg)
+
 <h5 align="center">> Hello World!<br><br>QA Engineer focado em games com CTFL e CT-GaMe. <br>Vivo caçando bugs, polindo experiências e garantindo que cada frame faça sentido. <br><br>Quando sobra tempo, brinco com DIY,  Arduino, IoT e APPs só pra manter a curiosidade afiada.</h5>
 
 <div align="center">
   <img src="./metrics/space-shooter.gif" alt="GitHub Space Shooter" />
 </div>
+<p align="center">
+  <a href="https://deadpiratestudios.com">
+    <img src="https://img.shields.io/badge/Dead%20Pirate%20Studios-Visit-333333?style=for-the-badge&logo=itchdotio&logoColor=white&labelColor=333333" alt="Dead Pirate Studios">
+  </a>
+
+  <a href="https://viralforge.com.br">
+    <img src="https://img.shields.io/badge/Viral%20Forge-Visit-333333?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=333333" alt="Viral Forge">
+  </a>
+
+  <a href="https://skedar.github.io">
+    <img src="https://img.shields.io/badge/Skedar%20Projects-Visit-333333?style=for-the-badge&logo=github&logoColor=white&labelColor=333333" alt="Skedar Projects">
+  </a>
+
+  <a href="https://buymeacoffee.com/skedar">
+    <img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Ginger%20Ale-333333?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=333333" alt="Buy Me a Ginger Ale">
+  </a>
+</p>
 
 ---
 <div align="center">
@@ -52,26 +71,125 @@ Mais em [skedarcorp.com](https://skedarcorp.com/)
 
 Mais em [GitHub](https://github.com/Skedar?tab=repositories)
 </td></tr></table>
+
 ---
+<h2 align="center">Projects</h2>
 
-<p align="center">
-  <a href="https://deadpiratestudios.com">
-    <img src="https://img.shields.io/badge/Dead%20Pirate%20Studios-Visit-333333?style=for-the-badge&logo=itchdotio&logoColor=white&labelColor=333333" alt="Dead Pirate Studios">
-  </a>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://skedarcorp.com">
+        <img width="100%" src="./assets/projects/skedar-corporation.svg" alt="Skedar Corporation">
+      </a>
+      <br>
+      <strong>Skedar Corporation</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://gamedesigner.space">
+        <img width="100%" src="./assets/projects/game-designer-space.svg" alt="Game Designer Space">
+      </a>
+      <br>
+      <strong>Game Designer Space</strong>
+    </td>
+  </tr>
 
-  <a href="https://viralforge.com.br">
-    <img src="https://img.shields.io/badge/Viral%20Forge-Visit-333333?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=333333" alt="Viral Forge">
-  </a>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://deadpiratestudios.com">
+        <img width="100%" src="./assets/projects/dead-pirate-studios.svg" alt="Dead Pirate Studios">
+      </a>
+      <br>
+      <strong>Dead Pirate Studios</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://skedar.github.io/projects/cyberpunk-archive/">
+        <img width="100%" src="./assets/projects/cyberpunk-archive.svg" alt="Cyberpunk Archive">
+      </a>
+      <br>
+      <strong>Cyberpunk Archive</strong>
+    </td>
+  </tr>
 
-  <a href="https://skedar.github.io">
-    <img src="https://img.shields.io/badge/Skedar%20Projects-Visit-333333?style=for-the-badge&logo=github&logoColor=white&labelColor=333333" alt="Skedar Projects">
-  </a>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://diversaoeducativa.com.br">
+        <img width="100%" src="./assets/projects/diversao-educativa.svg" alt="Diversão Educativa">
+      </a>
+      <br>
+      <strong>Diversão Educativa</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://turmadosaber.com.br">
+        <img width="100%" src="./assets/projects/turma-do-saber.svg" alt="Turma do Saber">
+      </a>
+      <br>
+      <strong>Turma do Saber</strong>
+    </td>
+  </tr>
 
-  <a href="https://buymeacoffee.com/skedar">
-    <img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Ginger%20Ale-333333?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=333333" alt="Buy Me a Ginger Ale">
-  </a>
-</p>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://viralforge.com.br">
+        <img width="50%" src="./assets/projects/viral-forge.svg" alt="Viral Forge">
+      </a>
+      <br>
+      <strong>Viral Forge</strong>
+    </td>
+  </tr>
+</table>
 
+<!-- Social links row -->
+<table>
+  <tr>
+    <td width="20%" align="center">
+      <a href="https://www.linkedin.com/in/skedarcorp">
+        <img
+          width="100%"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fskedarcorp&size=square&rounded=24"
+          alt="LinkedIn"
+        >
+      </a>
+    </td>
+    <td width="20%" align="center">
+      <a href="https://dev.to/skedar">
+        <img
+          width="100%"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fdev.to%2Fskedar&size=square&rounded=24"
+          alt="DEV Community"
+        >
+      </a>
+    </td>
+    <td width="20%" align="center">
+      <a href="https://www.reddit.com/user/skedarcorp">
+        <img
+          width="100%"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.reddit.com%2Fuser%2Fskedarcorp&size=square&rounded=24"
+          alt="Reddit"
+        >
+      </a>
+    </td>
+    <td width="20%" align="center">
+      <a href="https://discord.com/users/skedarcorp">
+        <img
+          width="100%"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fdiscord.com%2Fusers%2Fskedarcorp&size=square&rounded=24"
+          alt="Discord"
+        >
+      </a>
+    </td>
+    <td width="20%" align="center">
+      <a href="https://www.instagram.com/skedarproject">
+        <img
+          width="100%"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.instagram.com%2Fskedarproject&size=square&rounded=24"
+          alt="Instagram"
+        >
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
 ### 🤖 **Entre em contato comigo**
 - 💼 [Portfolio + Currículum](https://skedar.com.br)
 - 📧 Email: [contato@skedarcorp.com](mailto:contato@skedarcorp.com)
