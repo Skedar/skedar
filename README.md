@@ -73,7 +73,7 @@ Mais em [GitHub](https://github.com/Skedar?tab=repositories)
 </td></tr></table>
 
 ---
-<h2 align="center">Projects</h2>
+<h2 align="center">Active Projects_</h2>
 
 <table>
   <tr>
