@@ -5,17 +5,14 @@
 </div>
 
 ---
-
-<div align="center">
-  <img src="./metrics/steam.svg" width="48%" alt="Steam Activity" />
-    <img src="./metrics/achievements.svg" width="48%" alt="GitHub Achievements" />
-</div>
-
 <div align="center">
   <img src="./metrics/languages.svg" width="48%" alt="Most Used Languages" />
   <img src="./metrics/isocalendar.svg" width="48%" alt="Isometric Calendar" />
 </div>
-
+<div align="center">
+  <img src="./metrics/steam.svg" width="48%" alt="Steam Activity" />
+    <img src="./metrics/achievements.svg" width="48%" alt="GitHub Achievements" />
+</div>
 ---
 <table><tr><td valign="top" width="33%">
 
