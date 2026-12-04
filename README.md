@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="100%" src="./assets/banner.svg" alt="Header Banner" />
+</p>
+
 ![Typing SVG](./assets/typing.svg)
 
 <h5 align="center">> Hello World!<br><br>QA Engineer focado em games com CTFL e CT-GaMe. <br>Vivo caçando bugs, polindo experiências e garantindo que cada frame faça sentido. <br><br>Quando sobra tempo, brinco com DIY,  Arduino, IoT e APPs só pra manter a curiosidade afiada.</h5>
@@ -6,16 +10,20 @@
   <img src="./metrics/space-shooter.gif" alt="GitHub Space Shooter" />
 </div>
 <p align="center">
-  <a href="https://deadpiratestudios.com">
-    <img src="./assets/badges/dead-pirate-studios.svg" alt="Dead Pirate Studios">
-  </a>
-
   <a href="https://skedar.github.io">
     <img src="./assets/badges/skedar-projects.svg" alt="Skedar Projects">
   </a>
 
   <a href="https://buymeacoffee.com/skedar">
     <img src="./assets/badges/buy-me-a-ginger-ale.svg" alt="Buy Me a Ginger Ale">
+  </a>
+
+  <a href="https://github.com/sponsors/Skedar">
+    <img src="./assets/badges/github-sponsors.svg" alt="Sponsor on GitHub">
+  </a>
+
+  <a href="https://ko-fi.com/skedarcorp">
+    <img src="./assets/badges/ko-fi.svg" alt="Support on Ko-Fi">
   </a>
 </p>
 
