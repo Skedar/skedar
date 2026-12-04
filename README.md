@@ -54,7 +54,10 @@
   </tr>
 </table>
 
----
+<p align="center">
+  <img width="100%" src="./assets/dividers/divider_circuit_pulse_bar.svg" alt="divider_moving_neon_gradient" />
+</p>
+
 <h2 align="center">Active Projects_</h2>
 
 <table>
@@ -151,7 +154,10 @@
   </tr>
 </table>
 
----
+<p align="center">
+  <img width="100%" src="./assets/dividers/divider_dual_energy_tracks.svg" alt="divider_twin_serpant" />
+</p>
+
 <table><tr><td valign="top" width="33%">
 
 ### 🎮 Game Devlog
