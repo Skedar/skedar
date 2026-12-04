@@ -6,7 +6,6 @@
  QA Engineer focado em games com CTFL e CT-GaMe. <br>Vivo caçando bugs, polindo experiências e garantindo que cada frame faça sentido.
  </samp>
  </p>
-<br>
 <p align="center">
 <samp>
  「 Quando sobra tempo, brinco com DIY,  Arduino, IoT e APPs só pra manter a curiosidade afiada. 」
